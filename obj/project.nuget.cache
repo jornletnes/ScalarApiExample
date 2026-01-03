@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "u1wjiHKzx2s=",
+  "success": true,
+  "projectFilePath": "/home/jorn/repos/walwil/dataplatform_orig/dickingAround/ScalarApiExample/ScalarApiExample.csproj",
+  "expectedPackageFiles": [
+    "/home/jorn/.nuget/packages/asp.versioning.abstractions/8.1.0/asp.versioning.abstractions.8.1.0.nupkg.sha512",
+    "/home/jorn/.nuget/packages/asp.versioning.http/8.1.1/asp.versioning.http.8.1.1.nupkg.sha512",
+    "/home/jorn/.nuget/packages/asp.versioning.mvc/8.1.1/asp.versioning.mvc.8.1.1.nupkg.sha512",
+    "/home/jorn/.nuget/packages/asp.versioning.mvc.apiexplorer/8.1.1/asp.versioning.mvc.apiexplorer.8.1.1.nupkg.sha512",
+    "/home/jorn/.nuget/packages/microsoft.aspnetcore.openapi/10.0.1/microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "/home/jorn/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/home/jorn/.nuget/packages/scalar.aspnetcore/2.11.10/scalar.aspnetcore.2.11.10.nupkg.sha512"
+  ],
+  "logs": []
+}
